@@ -1,0 +1,22 @@
+[
+  {
+    "path": "review/HASAN-01-Mobile-Review.mp4",
+    "size_bytes": 13262388,
+    "sha256": "54db64bed11d71ec3b7d5a18b8bd6368f3be23334f4aa56eafe1895182eecf13",
+    "parts": [
+      "review/parts/HASAN-01-Mobile-Review.mp4.part00",
+      "review/parts/HASAN-01-Mobile-Review.mp4.part01"
+    ]
+  },
+  {
+    "path": "review/HASAN-01-Review-Final.mp4",
+    "size_bytes": 30482145,
+    "sha256": "b474569cf1a21919b2f79be2ce78abdd8559a6b87ddc082d7ae678c3902e6146",
+    "parts": [
+      "review/parts/HASAN-01-Review-Final.mp4.part00",
+      "review/parts/HASAN-01-Review-Final.mp4.part01",
+      "review/parts/HASAN-01-Review-Final.mp4.part02",
+      "review/parts/HASAN-01-Review-Final.mp4.part03"
+    ]
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "project": "HASAN-01",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 90,
+      "sha256": "28a2a5c411a695f78c43448c1e81861dc00f012327941600ce3d62dd834bd898"
+    },
+    {
+      "path": "CLAUDE.md",
+      "size_bytes": 3082,
+      "sha256": "b908549c9835868a54351e77d5e6f388cfa3f2ae75786455d360de68dcefb721"
+    },
+    {
+      "path": "HASAN-01-Visual-Credits.txt",
+      "size_bytes": 1486,
+      "sha256": "f531d49c94f71ddc30d1e792c4f899fc60ae875e4d55cef2f495e7e421e1c363"
+    },
+    {
+      "path": "HASAN-01-captions.ass",
+      "size_bytes": 5614,
+      "sha256": "9cd9df7b9abe798649f7d9b09645e357703bba395bf7cf25c02eb1a3fa7372a0"
+    },
+    {
+      "path": "HASAN-01-captions.srt",
+      "size_bytes": 2558,
+      "sha256": "11cd6794d676336d45bb5cab1d62b5ea75b0be6d1285d9a92f90009c0a91b0ef"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 2925,
+      "sha256": "6f4c7e8afdc9c916ea51a81e96a15a7a727db9b622582ee5a0d20eb88f50db3e"
+    },
+    {
+      "path": "SCRIPT-ar-EG.txt",
+      "size_bytes": 1418,
+      "sha256": "92c42e80d2cb0840e16e4e717dfa455175585440c9da296d6ef49802c0cbb943"
+    },
+    {
+      "path": "captions.tsv",
+      "size_bytes": 1785,
+      "sha256": "d54f9bd508853dd8818a364e90593353447a8a5c19728287a9aa8ec7a35d5262"
+    },
+    {
+      "path": "render.py",
+      "size_bytes": 5373,
+      "sha256": "819c0a245c62aec299a576a33ab6288d70fdfcebed94932bbcdc7cce229fd77d"
+    },
+    {
+      "path": "restore_reviews.py",
+      "size_bytes": 725,
+      "sha256": "86d0cda8f3fd92fbf99c55507fac53df56fe4a27ef91644b43c9eb98c789c2f9"
+    },
+    {
+      "path": "review/REVIEW-PARTS.json",
+      "size_bytes": 710,
+      "sha256": "2a4bf52c199696216fc07eed142e01effc6395261147b41b077d48be7f7f5133"
+    },
+    {
+      "path": "review/parts/HASAN-01-Mobile-Review.mp4.part00",
+      "size_bytes": 8000000,
+      "sha256": "bc8fee41082d72f7ee4e3a803455c7682d09ea5a0b96d3ca85251d56f2625a0e"
+    },
+    {
+      "path": "review/parts/HASAN-01-Mobile-Review.mp4.part01",
+      "size_bytes": 5262388,
+      "sha256": "c24a1d5a761439f8c5400bcce673d55bf08a996093676bf9dee64f0bafb723a8"
+    },
+    {
+      "path": "review/parts/HASAN-01-Review-Final.mp4.part00",
+      "size_bytes": 8000000,
+      "sha256": "1d1cdcf2734d3b2e585611c8026fac652f89a82ba1cfe045c0924ec119b146a2"
+    },
+    {
+      "path": "review/parts/HASAN-01-Review-Final.mp4.part01",
+      "size_bytes": 8000000,
+      "sha256": "54b9cca103befe1ab18e9a5aec07bae12573dd92f57a150715eb5f4671ce3955"
+    },
+    {
+      "path": "review/parts/HASAN-01-Review-Final.mp4.part02",
+      "size_bytes": 8000000,
+      "sha256": "8fc3a476504336e7e552328f55cb2d3db26399f56de425af95ced4df1b34d987"
+    },
+    {
+      "path": "review/parts/HASAN-01-Review-Final.mp4.part03",
+      "size_bytes": 6482145,
+      "sha256": "be00580ace20560a380eb9ab500ad68610f3cab436fe6ad0a65bc9c411ff54f9"
+    },
+    {
+      "path": "shots.json",
+      "size_bytes": 2394,
+      "sha256": "84dd4d6625f7b033ae33d08032f0f6f26ee067ed0edf71ec471cd36f4ca0f089"
+    },
+    {
+      "path": "visuals/chamber-pd.jpg",
+      "size_bytes": 744892,
+      "sha256": "c73d10f7192807200f2f5153834efdded383ccbc2c56b51898e4daad4e20683f"
+    },
+    {
+      "path": "visuals/courtyard-pd.jpg",
+      "size_bytes": 865097,
+      "sha256": "967ddc3d739cc060c738b3e678d3ebc8f0a2724468bcdb419062b316f6ecbe98"
+    },
+    {
+      "path": "visuals/exterior-a.jpg",
+      "size_bytes": 3961002,
+      "sha256": "311c9b317bfc78e2acc3b3ca8f97b80206da749fa8416c98fa7c9b1b549b0be7"
+    },
+    {
+      "path": "visuals/exterior-b.jpg",
+      "size_bytes": 591633,
+      "sha256": "f9402b9337ce3dbc84a098901f022f82ffe96e9e045a2df039639da5d671a341"
+    },
+    {
+      "path": "visuals/portal.jpg",
+      "size_bytes": 3310119,
+      "sha256": "72c44d8dfe6856a5e2127470d87718ff0d865078f115bc8b46fe7cd52b563fc6"
+    },
+    {
+      "path": "visuals/reconstruction.png",
+      "size_bytes": 2605716,
+      "sha256": "99d7fd009b4b8f4eebf8d8dc03803c8b64cadd08aca98d5e734302679d13cb7b"
+    },
+    {
+      "path": "voice-timing.json",
+      "size_bytes": 2190,
+      "sha256": "cffdc75ee9b16be82492f2d7d0dfed76a2cf03c93722b09a016cf3c172230f87"
+    },
+    {
+      "path": "voice.wav",
+      "size_bytes": 9833010,
+      "sha256": "b3976f06b686c18140b1f4aa2dbe1565e3a889ddfcfb5284deaabdd3ca73c9ea"
+    }
+  ],
+  "reconstructed_reviews": [
+    {
+      "path": "review/HASAN-01-Mobile-Review.mp4",
+      "size_bytes": 13262388,
+      "sha256": "54db64bed11d71ec3b7d5a18b8bd6368f3be23334f4aa56eafe1895182eecf13",
+      "parts": [
+        "review/parts/HASAN-01-Mobile-Review.mp4.part00",
+        "review/parts/HASAN-01-Mobile-Review.mp4.part01"
+      ]
+    },
+    {
+      "path": "review/HASAN-01-Review-Final.mp4",
+      "size_bytes": 30482145,
+      "sha256": "b474569cf1a21919b2f79be2ce78abdd8559a6b87ddc082d7ae678c3902e6146",
+      "parts": [
+        "review/parts/HASAN-01-Review-Final.mp4.part00",
+        "review/parts/HASAN-01-Review-Final.mp4.part01",
+        "review/parts/HASAN-01-Review-Final.mp4.part02",
+        "review/parts/HASAN-01-Review-Final.mp4.part03"
+      ]
+    }
+  ]
+}

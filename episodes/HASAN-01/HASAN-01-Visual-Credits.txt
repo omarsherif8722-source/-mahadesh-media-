@@ -1,0 +1,9 @@
+HASAN-01 — Visual credits and references
+
+Modern exteriors: Simon Berger (Pexels), https://www.pexels.com/photo/the-mosque-madrasa-of-sultan-hassan-10586819/ ; Yousef Salhamoud (Unsplash), https://unsplash.com/photos/brown-and-white-concrete-building-during-daytime-R9oCkCUcvBo
+Main portal: Eslam Mohammed Abdelmaksoud (Pexels), https://www.pexels.com/photo/sultan-hassan-mosque-27520728/
+Stock license terms (permit adaptation/use; attribution is voluntary): https://www.pexels.com/license/ and https://unsplash.com/license
+Historic courtyard (Plate XXV) and mausoleum section (Plate XXII): Pascal Xavier Coste, Architecture arabe, 1837. Public domain, via MIT Libraries and Vitrosearch respectively: https://dome.mit.edu/handle/1721.3/65850 and https://vitrosearch.ch/en/objects/2713046.
+Historical recreations: original generated illustrations labeled «إعادة تخيّل بالذكاء الاصطناعي» at point of use. The anonymous silhouettes, construction and doorway are reconstructions, rather than verified portraits or depictions of exact events. No body or empty grave is shown. Audio: approved Heytham/Haytham synthetic Egyptian Arabic narration only; no music.
+Historical architecture context: Ministry of Tourism and Antiquities, https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan and https://egymonuments.gov.eg/media/8980/mosque-of-sultan-hasan-en.pdf.
+The CC BY-SA photos collected as layout references were not used in the render.

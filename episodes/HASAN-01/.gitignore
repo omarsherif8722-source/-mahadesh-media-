@@ -1,0 +1,8 @@
+renders/
+__pycache__/
+cuts.txt
+HASAN-01-Claude-*.mp4
+.DS_Store
+
+review/*.mp4
+review/*.tmp
